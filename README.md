@@ -14,7 +14,7 @@ Full-stack developer from Armenia, Colombia 🇨🇴
 <p>
   <img src="https://skillicons.dev/icons?i=php,laravel,symfony,python" />
 </p>
-<p>PHP - LARAVEL - SYMFONY</p>
+<p>PHP - LARAVEL - SYMFONY - PYTHON</p>
 
 
 ## 🎨 Frontend
