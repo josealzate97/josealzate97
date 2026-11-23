@@ -1,9 +1,9 @@
 
 ## 👨‍💻 José Idier Alzate Barragan
 
-Full-stack developer from Armenia, Colombia 🇨🇴
+Im a Full-stack developer from Armenia, Colombia 🇨🇴
 
-⚡ 9+ years building web applications  
+⚡ 9+ years building web applications, landing pages  
 🐘 PHP : Symfony / Laravel / JavaScript : Alpine / Angular / Vue Js
 
 🐳 Docker / CI & Linux enthusiast  
