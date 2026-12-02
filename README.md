@@ -56,9 +56,7 @@ Im a Full-stack developer from Armenia, Colombia 🇨🇴
 
 ## 📚 Currently Learning
 
-- UI/UX Design
-- IA Concepts (Prompt, Agents, MCP)
-- Angular Js
+- Laravel Rust
 - Scalable backend patterns
 - AI-Assisted Development
 
