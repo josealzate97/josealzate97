@@ -59,7 +59,7 @@ Im a Full-stack developer from Armenia, Colombia 🇨🇴
 - Laravel Rust
 - Scalable backend patterns
 - AI-Assisted Development
-- Creating my own software business
+- Founding my own software business
 
 ## 🌎 Contact
 
